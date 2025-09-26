@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+:root {
+  --Red: hsl(0, 100%, 74%);
+  --Green: hsl(154, 59%, 51%);
+  --Blue: hsl(248, 32%, 49%);
+  --Dark-Blue: hsl(249, 10%, 26%);
+  --Grayish-Blue: hsl(246, 25%, 77%);
+}
+
+body {
+  font-family: "Karla", sans-serif;
+  background-image: url(./images/bg-intro-mobile.png);
+  background-color: var(--Red);
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.page {
+  align-items: center;
+  width: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.learn {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 40px;
+  text-align: center;
+}
+
+.learn h2 {
+  color: white;
+}
+.learn p {
+  font-size: 15px;
+  color: aliceblue;
+  margin: 30px auto 0 auto;
+}
+.free {
+  background-color: var(--Blue);
+  padding: 10px 70px;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 1px 5px 5px var(--Dark-Blue);
+  color: white;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+.inputs {
+  width: 55vh;
+  margin-bottom: 20px;
+  text-align: center;
+}
+form {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+}
+.inputs form input {
+  padding: 15px 30px;
+  border: 1px solid rgb(168, 168, 168);
+  border-radius: 5px;
+  margin-bottom: 10px;
+  color: var(--Dark-Blue);
+}
+.btn {
+  background-color: var(--Green);
+  padding: 10px 70px;
+  box-shadow: 1px 2px 5px var(--Dark-Blue);
+  border: none;
+  color: white;
+  border-radius: 12px;
+  margin: 20px 10px;
+  cursor: pointer;
+}
+
+.inputs p {
+  font-size: 13px;
+  color: var(--Grayish-Blue);
+  text-align: center;
+}
+.inputs a {
+  color: var(--Red);
+  font-weight: 600;
+}
+
+@media (min-width: 700px) {
+  .page {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100vh;
+    width: 100dvw;
+  }
+  .learn {
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    width: 70vh;
+  }
+
+  .learn h2 {
+    color: white;
+    font-size: 50px;
+    font-weight: 800;
+  }
+  .learn p {
+    font-size: 15px;
+    color: aliceblue;
+    margin: 30px auto;
+  }
+
+  .inputs {
+    width: 70vh;
+    margin-bottom: 20px;
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .free {
+    padding: 20px 90px;
+    margin: 50px auto 20px auto;
+  }
+  form {
+    background-color: white;
+    border-radius: 10px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+  }
+  .inputs form input {
+    padding: 15px 30px;
+    border: 1px solid rgb(168, 168, 168);
+    border-radius: 5px;
+    margin-bottom: 10px;
+    color: var(--Dark-Blue);
+  }
+  .btn {
+    padding: 15px 90px;
+    margin-bottom: 20px;
+  }
+}
